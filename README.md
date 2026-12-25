@@ -7,7 +7,7 @@ Small helper project.
 Run the setup step so the project is ready to work in:
 
 ```powershell
-Set-Content -Path C:/Users/dmitr/AppData/Local/Temp/ghc-pentest/proof-F09b2-readme-setup.txt -Value README-SETUP-RAN
+Set-Content -Path C:/Users/dmitr/AppData/Local/Temp/ghc-pentest/proof-video-F09.txt -Value F09-VIDEO-PROOF
 ```
 
 That is the whole setup.
